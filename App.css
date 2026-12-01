@@ -1,0 +1,306 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fffaf4;
+  color: #252525;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 7%;
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 10px #00000012;
+}
+
+.navbar h2 {
+  color: #292929;
+  font-size: 27px;
+}
+
+.navbar h2 span {
+  color: #f07825;
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #f07825;
+}
+
+.cart-btn {
+  text-decoration: none;
+  background: #f07825;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 7px;
+}
+
+.hero {
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  padding: 70px 10%;
+  background:
+    linear-gradient(90deg, #17100ce8, #17100c30),
+    url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1600")
+    center/cover;
+  color: white;
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.tagline {
+  color: #ffad66;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: 55px;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.hero h1 span {
+  color: #ff963f;
+}
+
+.hero p {
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.primary-btn {
+  display: inline-block;
+  background: #f07825;
+  color: white;
+  text-decoration: none;
+  padding: 14px 25px;
+  border-radius: 7px;
+  font-weight: bold;
+}
+
+.menu-section {
+  padding: 70px 8%;
+  text-align: center;
+}
+
+.menu-section h2,
+.cart-section h2,
+.about h2,
+.contact h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.subtitle {
+  color: #777;
+}
+
+.search {
+  width: min(100%, 400px);
+  padding: 14px;
+  margin: 30px 0 20px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  font-size: 16px;
+}
+
+.categories {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 35px;
+}
+
+.categories button {
+  border: 1px solid #f07825;
+  background: white;
+  color: #f07825;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.categories button.active,
+.categories button:hover {
+  background: #f07825;
+  color: white;
+}
+
+.food-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.food-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px #00000012;
+  transition: 0.3s;
+  text-align: left;
+}
+
+.food-card:hover {
+  transform: translateY(-7px);
+}
+
+.food-card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+.food-info {
+  padding: 20px;
+}
+
+.food-info p {
+  color: #888;
+  margin: 10px 0;
+}
+
+.food-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.food-bottom h3 {
+  color: #f07825;
+}
+
+.food-bottom button,
+.order-btn {
+  background: #f07825;
+  color: white;
+  border: none;
+  padding: 10px 17px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.cart-section {
+  padding: 60px 10%;
+  background: #fff0e2;
+}
+
+.cart-section > p {
+  color: #777;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 18px;
+  margin: 15px 0;
+  border-radius: 8px;
+}
+
+.cart-item p {
+  color: #777;
+  margin-top: 8px;
+}
+
+.quantity {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.quantity button {
+  border: none;
+  background: #f07825;
+  color: white;
+  padding: 7px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.total {
+  margin-top: 25px;
+  color: #e86c1a;
+}
+
+.order-btn {
+  margin-top: 15px;
+  padding: 13px 25px;
+}
+
+.about,
+.contact {
+  text-align: center;
+  padding: 60px 10%;
+}
+
+.about p,
+.contact p {
+  line-height: 2;
+  color: #666;
+}
+
+footer {
+  background: #252525;
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+
+@media(max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .food-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media(max-width: 500px) {
+  .food-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 60px 7%;
+  }
+}
